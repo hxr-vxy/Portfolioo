@@ -1,0 +1,161 @@
+body{
+    margin: 0;
+}
+
+header{
+    padding: 20px;
+}
+
+header nav{
+    display: flex;
+    list-style: none;
+    border-bottom: 1px solid #eee;
+    justify-content: flex-end;
+    position: fixed;
+    left: 1200px;
+
+}
+
+li{
+    margin: 10px;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    padding: 20px;
+}
+
+div{
+    display: flex;
+    gap: 100px;
+}
+
+.intro{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 20px;
+    text-align: start;
+    margin-left: 300px;
+    margin-top: 250px;
+
+}
+
+.picture{
+    margin-top: 60px;
+    height: 450px;
+    width: 500px;
+    border-bottom-left-radius: 200px;
+    border-bottom-right-radius: 90px;
+    border-top-left-radius: 90px;
+    border-top-right-radius: 250px;
+    justify-content: end;
+}
+
+h1{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 35px;
+    text-align: center;
+    margin-top: 100px;
+    padding-bottom: 30px;
+}
+
+.info{
+    align-items: center;
+    font-family: 'Courier New', Courier, monospace;
+    justify-content: center;
+    padding-left: 200px;
+    padding-right: 200px;
+    text-align: center;
+    font-size: 20px;
+
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+}
+
+.skills img {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    background: #fff;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.skills img:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.18);
+}
+
+.contact {
+    text-align: center;
+    margin-bottom: 8px;
+    font-size: 28px;
+    color: #333;
+}
+
+p {
+    text-align: center;
+    margin-bottom: 18px;
+    color: #555;
+    font-size: 14px;
+}
+
+form {
+    max-width: 400px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 18px;
+    background: white;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+}
+
+form label {
+    font-size: 13px;
+    color: #444;
+}
+
+form input[type="text"],
+form input[type="email"],
+form input[type="tel"],
+form textarea {
+    width: 95%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    color: #333;
+}
+
+form textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+#submit {
+    background: #333;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background 0.2s ease;
+}
+
+#submit:hover {
+    background: #555;
+}
